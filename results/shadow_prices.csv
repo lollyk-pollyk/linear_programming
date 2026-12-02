@@ -1,0 +1,30 @@
+constraint,shadow_price_rub_mwh
+demand_hour_1,42.0
+demand_hour_2,42.0
+demand_hour_3,42.0
+demand_hour_4,42.0
+demand_hour_5,42.0
+demand_hour_6,42.0
+demand_hour_7,42.0
+demand_hour_8,42.0
+demand_hour_9,42.0
+demand_hour_10,42.0
+demand_hour_11,42.0
+demand_hour_12,42.0
+demand_hour_13,42.0
+demand_hour_14,42.0
+demand_hour_15,42.0
+demand_hour_16,42.0
+demand_hour_17,42.0
+demand_hour_18,42.0
+demand_hour_19,42.0
+demand_hour_20,42.0
+demand_hour_21,42.0
+demand_hour_22,42.0
+demand_hour_23,42.0
+demand_hour_24,42.0
+daily_limit_АЭС,24.0
+daily_limit_Угольная ТЭС,0.0
+daily_limit_Газовая ТЭС,0.0
+daily_limit_ГЭС,30.0
+daily_limit_ВЭС,34.0

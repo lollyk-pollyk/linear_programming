@@ -1,0 +1,11 @@
+{
+  "feasible": true,
+  "tolerance": 1e-07,
+  "max_lower_bound_violation": 0.0,
+  "max_hourly_capacity_violation": 0.0,
+  "max_hourly_demand_shortfall": 0.0,
+  "max_daily_limit_violation": 0.0,
+  "objective_recomputed_rub": 312633.104,
+  "total_generation_mwh": 14810.312000000002,
+  "total_demand_mwh": 14810.312000000002
+}

@@ -1,0 +1,4 @@
+scenario,status,objective_rub
+base,optimal,312633.10399999993
+coal_capacity_minus_20pct,optimal,339993.104
+stress_demand_plus_10pct_and_nuclear_coal_minus_20pct,optimal,403230.74000000017
